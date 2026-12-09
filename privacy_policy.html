@@ -68,8 +68,9 @@
     <li>the image file size, if the image host makes that information available.</li>
   </ul>
   <p>
-    The extension uses the active-tab and scripting capabilities to inspect
-    the current page when the user initiates a scan. It is not designed to
+    The extension uses its declared host permissions and the Chrome
+    scripting capability to inject its scanning script into a supported
+    current tab after the user initiates a scan. It is not designed to
     monitor browsing activity across tabs or to run scans automatically.
   </p>
 
@@ -113,25 +114,25 @@
   <h2>6. Permissions</h2>
   <ul>
     <li>
-      <strong>activeTab:</strong> allows access to the currently active
-      tab after the user invokes the extension, so the current product
-      page can be scanned.
+      <strong>scripting:</strong> used to inject the extension's scanning
+      script into the current supported storefront tab after the user
+      clicks the scan button. The script reads product-gallery image
+      information and returns the results to the extension popup.
     </li>
     <li>
-      <strong>scripting:</strong> allows the image-scanning script to inspect
-      loaded product gallery images on that page after the user starts a scan.
-    </li>
-    <li>
-      <strong>downloads:</strong> allows the user-requested CSV report to be
-      saved to the user's device.
-    </li>
-    <li>
-      <strong>Host permissions:</strong> support requests for image metadata
-      and file-size information from image hosts used by images found on the
-      scanned page. Requests are limited to what the extension's
-      implementation and declared host permissions require.
+      <strong>Host permissions:</strong> limited to the storefront and
+      Shopify image-host domains listed in the manifest. They allow the
+      extension to run its user-initiated scan on supported storefronts
+      and make image metadata requests to relevant image hosts.
     </li>
   </ul>
+  <p>
+    The extension does not request the <code>activeTab</code> permission.
+    Access to the supported storefronts is provided through the declared
+    host permissions. It also does not request the <code>downloads</code>
+    permission; CSV export uses a standard browser download link rather
+    than the Chrome downloads API.
+  </p>
 
   <h2>7. Children's privacy</h2>
   <p>

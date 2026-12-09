@@ -3,7 +3,9 @@
   "name": "Shopify Image Checker",
   "version": "1.0.0",
   "description": "Check image dimensions, formats and file sizes on the current Shopify product page.",
-  "permissions": ["activeTab", "scripting", "downloads"],
+  "permissions": [
+    "scripting"
+  ],
   "host_permissions": [
     "https://*.myshopify.com/*",
     "https://*.shopify.com/*",
