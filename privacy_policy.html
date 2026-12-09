@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the Shopify Image Checker Chrome extension.">
+  <title>Privacy Policy | Shopify Image Checker</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      background: #f6f7f9;
+      color: #252a31;
+      font: 16px/1.7 Arial, Helvetica, sans-serif;
+    }
+    main {
+      box-sizing: border-box;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 38px 42px;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+    }
+    h1, h2 { color: #171b22; line-height: 1.3; }
+    h1 { margin-top: 0; font-size: 2rem; }
+    h2 { margin-top: 30px; font-size: 1.2rem; }
+    p, li { color: #414852; }
+    a { color: #155eef; overflow-wrap: anywhere; }
+    .updated { color: #667085; font-size: .92rem; }
+    footer {
+      margin-top: 38px;
+      padding-top: 20px;
+      border-top: 1px solid #e5e7eb;
+      color: #667085;
+      font-size: .92rem;
+    }
+    @media (max-width: 600px) {
+      main { margin: 0; padding: 26px 20px; border: 0; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p><strong>Shopify Image Checker</strong> — Chrome extension</p>
+  <p class="updated">Last updated: 9 December 2026</p>
+
+  <h2>1. About this extension</h2>
+  <p>
+    Shopify Image Checker is an independently developed browser extension
+    that lets a user scan images displayed in the product gallery of the
+    currently open Shopify storefront product page. It reports image
+    dimensions, identifies a likely image format, and attempts to retrieve
+    image file sizes where the image host allows the request.
+  </p>
+
+  <h2>2. Information the extension accesses</h2>
+  <p>
+    A scan runs only after the user chooses to start it. To perform that
+    scan, the extension accesses information about images found in the
+    current product page, which may include:
+  </p>
+  <ul>
+    <li>Image URLs;</li>
+    <li>the image's loaded natural width and height;</li>
+    <li>the image format inferred from its URL or available response information; and</li>
+    <li>the image file size, if the image host makes that information available.</li>
+  </ul>
+  <p>
+    The extension uses the active-tab and scripting capabilities to inspect
+    the current page when the user initiates a scan. It is not designed to
+    monitor browsing activity across tabs or to run scans automatically.
+  </p>
+
+  <h2>3. How information is used</h2>
+  <p>
+    The image information described above is used to display scan results,
+    compare images against the thresholds selected in the extension, flag
+    images that fall below the selected width or height or exceed the
+    selected file-size limit, and prepare a CSV report when the user
+    requests an export.
+  </p>
+
+  <h2>4. File-size checks and third-party image hosts</h2>
+  <p>
+    To check file size, the extension may make an HTTP HEAD request to an
+    image URL found on the page. This request is sent to the server hosting
+    that image, not to the extension developer. Whether a file size can be
+    retrieved depends on the image host's response and cross-origin access
+    rules. Some hosts may not support or permit this check.
+  </p>
+  <p>
+    As with ordinary web requests, the image host may receive technical
+    connection information such as the requester's IP address and standard
+    request metadata. The image host handles that information under its
+    own privacy policy and practices.
+  </p>
+
+  <h2>5. Storage, reports and sharing</h2>
+  <p>
+    Scan results are used by the extension to show the report in the
+    browser. When the user chooses CSV export, the extension uses Chrome's
+    downloads functionality to save the report to the user's device.
+  </p>
+  <p>
+    The extension's described functionality does not require an account,
+    and the developer does not receive the scanned image information or
+    exported CSV reports. The extension does not sell scan results or use
+    them for advertising.
+  </p>
+
+  <h2>6. Permissions</h2>
+  <ul>
+    <li>
+      <strong>activeTab:</strong> allows access to the currently active
+      tab after the user invokes the extension, so the current product
+      page can be scanned.
+    </li>
+    <li>
+      <strong>scripting:</strong> allows the image-scanning script to inspect
+      loaded product gallery images on that page after the user starts a scan.
+    </li>
+    <li>
+      <strong>downloads:</strong> allows the user-requested CSV report to be
+      saved to the user's device.
+    </li>
+    <li>
+      <strong>Host permissions:</strong> support requests for image metadata
+      and file-size information from image hosts used by images found on the
+      scanned page. Requests are limited to what the extension's
+      implementation and declared host permissions require.
+    </li>
+  </ul>
+
+  <h2>7. Children's privacy</h2>
+  <p>
+    Shopify Image Checker is a general-purpose utility and is not designed
+    to collect personal information from children.
+  </p>
+
+  <h2>8. Data security and retention</h2>
+  <p>
+    The extension is designed to process scan information locally in the
+    browser and to save a report only when the user requests a CSV export.
+    The developer does not maintain a server-side store of scan results.
+    A downloaded CSV file remains under the user's control and can be
+    deleted by the user from their device.
+  </p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>
+    This policy may be updated if the extension's features or data-handling
+    practices change. The latest version will be made available at the
+    privacy-policy URL linked from the Chrome Web Store listing.
+  </p>
+
+  <h2>10. Contact</h2>
+  <p>
+    For privacy questions or support requests, please use the support
+    contact or support link provided on the Shopify Image Checker
+    Chrome Web Store listing.
+  </p>
+
+  <footer>
+    <p>
+      Shopify Image Checker is an independent project. It is not affiliated
+      with, endorsed by, or officially maintained by Shopify or SEGA Store.
+    </p>
+    <p>
+      Related ecommerce website:
+      <a href="https://segastore.uk/" target="_blank" rel="noopener noreferrer">SEGASTORE.UK</a>
+    </p>
+  </footer>
+</main>
+</body>
+</html>
