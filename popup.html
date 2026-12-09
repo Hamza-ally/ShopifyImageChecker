@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shopify Image Checker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">IC</div>
+      <div>
+        <h1>Shopify Image Checker</h1>
+        <p id="page-status">Ready to scan the current product</p>
+      </div>
+    </header>
+
+    <section class="settings">
+      <div class="field">
+        <label for="minWidth">Minimum width (px)</label>
+        <input id="minWidth" type="number" min="1" value="1000">
+      </div>
+      <div class="field">
+        <label for="minHeight">Minimum height (px)</label>
+        <input id="minHeight" type="number" min="1" value="1000">
+      </div>
+      <div class="field">
+        <label for="maxSize">Maximum file size (MB)</label>
+        <input id="maxSize" type="number" min="0.01" step="0.1" value="2">
+      </div>
+    </section>
+
+    <button id="scanButton" class="primary">Scan Product Images</button>
+    <div id="message" class="message" role="status">Open a Shopify product page, then scan.</div>
+
+    <section id="summary" class="summary hidden">
+      <div class="stat"><strong id="imageCount">0</strong><span>Images</span></div>
+      <div class="stat"><strong id="issueCount">0</strong><span>Need attention</span></div>
+    </section>
+
+    <section id="results" class="results"></section>
+    <button id="exportButton" class="secondary hidden">Export CSV</button>
+    <footer>Image measurements are read from the loaded product page. File sizes may be unavailable when the image host blocks cross-origin requests.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
