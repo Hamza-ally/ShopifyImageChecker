@@ -11,9 +11,7 @@
     "https://*.shopify.com/*",
     "https://*.shopifycdn.com/*",
     "https://*.shopifycdn.net/*",
-    "https://cdn.shopify.com/*",
-    "https://segastore.uk/*",
-    "https://www.segastore.uk/*"
+    "https://cdn.shopify.com/*"
   ],
   "action": {
     "default_title": "Shopify Image Checker",
